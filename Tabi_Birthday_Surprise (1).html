@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f25">
+<title>For Tabi — A Little Birthday Magic</title>
+<style>
+:root{--ink:#160f25;--plum:#382044;--pink:#ffb7d5;--rose:#f06fa6;--gold:#f4d28a;--cream:#fff6f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 15%,#8e477044,transparent 30%),radial-gradient(circle at 85% 75%,#6c4d9940,transparent 35%);z-index:-1}
+a{color:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:var(--gold);font-size:22px;opacity:.65;animation:twinkle 2.5s infinite alternate}.hero:before{top:17%;left:13%}.hero:after{right:14%;bottom:19%;animation-delay:1s}
+@keyframes twinkle{to{opacity:.2;transform:scale(.65) rotate(35deg)}}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-size:clamp(56px,12vw,112px);line-height:.92;margin:22px 0 14px;font-weight:400;letter-spacing:-.06em}
+h1 span{display:block;color:var(--pink);font-style:italic;text-shadow:0 0 35px #f06fa655}
+.subtitle{font:14px/1.8 Arial,sans-serif;color:#e9d9e8;max-width:520px;margin:22px auto}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:999px;padding:14px 25px;margin-top:18px;text-decoration:none;color:var(--cream);font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;transition:.25s;background:#ffffff08;cursor:pointer}
+.btn:hover{background:var(--gold);color:var(--ink);transform:translateY(-3px)}
+.scroll{position:absolute;bottom:25px;font:10px Arial,sans-serif;letter-spacing:.25em;color:#d8bed2}
+section{padding:90px 20px}.wrap{width:min(100%,920px);margin:auto}.center{text-align:center}
+.kicker{color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase}
+h2{font-size:clamp(34px,6vw,55px);font-weight:400;margin:14px 0 22px}h2 em{color:var(--pink)}
+.intro{color:#e5d6e3;font:15px/1.9 Arial,sans-serif;max-width:660px;margin:0 auto}
+.card{border:1px solid #f4d28a55;background:linear-gradient(135deg,#ffffff0c,#ffffff04);border-radius:24px;padding:clamp(25px,5vw,48px);box-shadow:0 25px 80px #0005;backdrop-filter:blur(8px)}
+.quote{font-size:clamp(22px,4vw,31px);line-height:1.5;color:var(--pink);font-style:italic}
+.urdu{font:17px/2 Arial,sans-serif;color:#ffe1ed;margin-top:18px}
+.divider{width:75px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.tile{min-height:190px;border-radius:20px;padding:25px 18px;background:linear-gradient(145deg,#58334f,#21172f);border:1px solid #ffffff18;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.tile b{font-size:32px;color:var(--gold);font-weight:400}.tile strong{font-size:19px;font-weight:400;margin:12px 0 7px}.tile small{font:12px/1.6 Arial,sans-serif;color:#e8d8e6}
+.photo-frame{margin:32px auto 0;max-width:440px;aspect-ratio:4/3;border:1px dashed #f4d28a99;border-radius:24px;display:grid;place-items:center;text-align:center;padding:25px;background:linear-gradient(135deg,#ffffff0b,#f06fa611);color:#e9d9e8;font:13px/1.8 Arial,sans-serif}
+.photo-frame span{display:block;font-size:38px;margin-bottom:12px}
+.letter{max-width:720px;margin:35px auto 0;text-align:left;font:15px/2 Arial,sans-serif;color:#f1e5ed}
+.letter p{margin:0 0 17px}.signature{font:italic 28px Georgia;color:var(--pink);margin-top:26px}
+.surprise{display:none;margin:28px auto 0;max-width:650px;animation:appear .7s ease}.surprise.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:35px 20px 55px;color:#bca8bb;font:11px Arial,sans-serif;letter-spacing:.12em}
+.heart{color:#ff8ebc}.sparkle{position:fixed;top:-20px;pointer-events:none;z-index:5;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}.tile{min-height:145px}section{padding:70px 18px}.hero{min-height:92svh}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="eyebrow">A little celebration, made just for you</div>
+    <h1>Happy Birthday <span>Tabi</span></h1>
+    <p class="subtitle">To someone who makes ordinary moments feel a little more special. Today, the spotlight is all yours.</p>
+    <a class="btn" href="#birthday-note">Open your little surprise</a>
+  </div>
+  <div class="scroll">SCROLL FOR YOUR MAGIC ↓</div>
+</header>
+
+<section class="center">
+ <div class="wrap">
+  <div class="kicker">A wish from the heart</div>
+  <h2>For the lovely <em>Tabeen</em></h2>
+  <p class="intro">Some people bring their own kind of sunshine. May your new year be filled with beautiful beginnings, peaceful days, unexpected blessings, and countless reasons to smile.</p>
+  <div class="divider"></div>
+  <div class="card">
+    <div class="quote">“May life always be as kind to you as your heart is to the people around you.”</div>
+    <div class="urdu">Tumhari muskurahat hamesha yunhi qayam rahe,<br>tumhari zindagi khushiyon se bhari rahe. ❤️</div>
+  </div>
+ </div>
+</section>
+
+<section class="center" style="background:linear-gradient(180deg,transparent,#28182f88,transparent)">
+ <div class="wrap">
+  <div class="kicker">A few things you deserve</div>
+  <h2>Your year, your <em>magic</em></h2>
+  <div class="grid">
+   <div class="tile"><b>✧</b><strong endless="no">Endless happiness</strong><small>Little joys that turn into unforgettable memories.</small></div>
+   <div class="tile"><b>♡</b><strong>Love & laughter</strong><small>People who value you and moments that make you glow.</small></div>
+   <div class="tile"><b>✦</b><strong>Dreams come true</strong><small>New doors, brave steps, and beautiful surprises.</small></div>
+  </div>
+ </div>
+</section>
+
+
+<section class="center" id="countdown">
+ <div class="wrap">
+  <div class="kicker">The special day is getting closer</div>
+  <h2>Countdown to <em>Tabi's Day</em></h2>
+  <p class="intro">16 December 2026 — a day made a little more magical because it's yours.</p>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr);max-width:650px;margin-left:auto;margin-right:auto">
+   <div class="tile"><b id="days">00</b><small>Days</small></div>
+   <div class="tile"><b id="hours">00</b><small>Hours</small></div>
+   <div class="tile"><b id="minutes">00</b><small>Minutes</small></div>
+   <div class="tile"><b id="seconds">00</b><small>Seconds</small></div>
+  </div>
+  <p class="intro" id="countdownMessage" style="margin-top:20px">Every second brings us closer to your celebration! ✨</p>
+  <button class="btn" id="calendarBtn" type="button">＋ Add birthday reminder to calendar</button>
+  <p class="intro" style="font-size:11px;margin-top:12px">Adds an all-day event for 16 December 2026, with a reminder one day before (if supported by your calendar).</p>
+ </div>
+</section>
+
+<section class="center" id="birthday-song" style="padding-top:35px">
+ <div class="wrap">
+  <div class="kicker">A tune for your special day</div>
+  <h2>Press play, <em>birthday girl</em> 🎶</h2>
+  <p class="intro">A little birthday melody made just for this celebration. Turn your volume up!</p>
+  <button class="btn" id="songBtn" type="button">▶ Play birthday song</button>
+  <p class="intro" id="songStatus" style="font-size:11px;margin-top:12px">Tap to play or pause the melody.</p>
+ </div>
+</section>
+
+
+<section class="center" id="tabi-movie" style="background:linear-gradient(180deg,transparent,#2d193888,transparent)">
+ <div class="wrap">
+  <div class="kicker">A birthday moment, just for you</div>
+  <h2>Tabi's little <em>birthday movie</em> 🎬</h2>
+  <p class="intro">A special animated surprise: a cake arrives, the candles are blown out, and the birthday celebration begins.</p>
+  <div style="max-width:520px;margin:32px auto 0;border:1px solid #f4d28a88;border-radius:22px;overflow:hidden;box-shadow:0 25px 80px #0007">
+   <img src="Tabi_Birthday_Animation.gif" alt="Animated birthday surprise for Tabi: a young man brings a cake, Tabi blows out the candles, and they cut the cake together" style="display:block;width:100%;height:auto">
+  </div>
+  <p class="intro" style="font-size:12px;margin-top:16px">Turn on the birthday melody above, then enjoy the little movie. ♡</p>
+ </div>
+</section>
+
+<section class="center">
+ <div class="wrap">
+  <div class="kicker">A space for your memories</div>
+  <h2>Little moments, <em>big smiles</em></h2>
+  <p class="intro">This spot is waiting for a favourite picture of you — or a memory you never want to forget.</p>
+  <div class="photo-frame"><div><span>♡</span><strong>Your favourite photo goes here</strong><br>Replace this box with a picture of Tabi or a favourite memory.</div></div>
+ </div>
+</section>
+
+<section id="birthday-note" class="center">
+ <div class="wrap">
+  <div class="kicker">A little note, just for you</div>
+  <h2>Dear <em>Tabi</em>…</h2>
+  <div class="card letter">
+   <p>Happy Birthday, Tabeen! 🥳</p>
+   <p>I hope today reminds you how special you are. May this new chapter bring you confidence when life feels uncertain, strength for every challenge, and happiness in the smallest everyday things.</p>
+   <p>Keep being your wonderful self. Never stop dreaming, laughing, and becoming the person you want to be. You deserve genuine smiles, loyal people, beautiful opportunities, and a life that feels as lovely as the wishes being sent your way today.</p>
+   <p class="urdu">Har dua mein tumhari khushi maangta hoon,<br>Allah tumhare har khwab ko haqeeqat bana de. 🤍</p>
+   <p>Have the most beautiful birthday. Make a wish, enjoy your day, and remember — you deserve all the good things coming your way.</p>
+   <div class="signature">With lots of best wishes ♡</div>
+  </div>
+  <button class="btn" id="surpriseBtn" type="button">One last surprise ✨</button>
+  <div class="surprise card" id="surprise">
+    <div class="quote">You are one of a kind, Tabi. Never forget that. 💗</div>
+    <p class="urdu">Hamesha khush raho, hansti raho,<br>aur apni roshni se duniya jagmagati raho. ✨</p>
+    <div class="divider"></div>
+    <div class="eyebrow">Made with care, especially for Tabi</div>
+  </div>
+ </div>
+</section>
+<footer>MADE WITH <span class="heart">♥</span> FOR TABEEN · HAPPY BIRTHDAY</footer>
+<script>
+
+// Live countdown to midnight at the start of Tabi's birthday (visitor's local time).
+const birthdayTarget = new Date(2026, 11, 16, 0, 0, 0).getTime();
+function updateCountdown(){
+  const diff = birthdayTarget - Date.now();
+  if(diff <= 0){
+    ['days','hours','minutes','seconds'].forEach(id => document.getElementById(id).textContent='00');
+    document.getElementById('countdownMessage').textContent = "It's Tabi's birthday! Happy Birthday! 🎂";
+    return;
+  }
+  const units = {
+    days: Math.floor(diff / 86400000),
+    hours: Math.floor((diff % 86400000) / 3600000),
+    minutes: Math.floor((diff % 3600000) / 60000),
+    seconds: Math.floor((diff % 60000) / 1000)
+  };
+  Object.entries(units).forEach(([id,value]) => document.getElementById(id).textContent=String(value).padStart(2,'0'));
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// Download a calendar event. The alarm is set for one day before, where supported.
+document.getElementById('calendarBtn').addEventListener('click',()=>{
+  const ics = [
+    'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Birthday Surprise//Tabi//EN','CALSCALE:GREGORIAN',
+    'BEGIN:VEVENT','UID:tabi-birthday-20261216@birthday-surprise',
+    'DTSTAMP:20261201T000000Z','DTSTART;VALUE=DATE:20261216','DTEND;VALUE=DATE:20261217',
+    'SUMMARY:Happy Birthday Tabi! 🎂','DESCRIPTION:It is Tabi (Tabeen)\\'s birthday. Send her your warmest wishes!',
+    'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:Tomorrow is Tabi\\'s birthday!','END:VALARM',
+    'END:VEVENT','END:VCALENDAR'
+  ].join('\\r\\n');
+  const blob = new Blob([ics],{type:'text/calendar;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href=url; link.download='Tabi_Birthday_Reminder_16_Dec_2026.ics';
+  document.body.appendChild(link); link.click(); link.remove();
+  URL.revokeObjectURL(url);
+});
+
+// Original instrumental birthday melody using the browser's audio engine (no external song file).
+let audioContext=null, songTimers=[], songPlaying=false;
+const songBtn=document.getElementById('songBtn');
+const melody=[
+  [392,0.32],[392,0.32],[440,0.64],[392,0.64],[523.25,0.64],[493.88,1.0],
+  [392,0.32],[392,0.32],[440,0.64],[392,0.64],[587.33,0.64],[523.25,1.0],
+  [392,0.32],[392,0.32],[783.99,0.64],[659.25,0.64],[523.25,0.64],[493.88,0.64],[440,1.0],
+  [698.46,0.32],[698.46,0.32],[659.25,0.64],[523.25,0.64],[587.33,0.64],[523.25,1.1]
+];
+function stopSong(){
+  songTimers.forEach(clearTimeout); songTimers=[];
+  if(audioContext){audioContext.close();audioContext=null;}
+  songPlaying=false; songBtn.textContent='▶ Play birthday song';
+  document.getElementById('songStatus').textContent='Tap to play or pause the melody.';
+}
+songBtn.addEventListener('click',async()=>{
+  if(songPlaying){stopSong();return;}
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  if(!AudioCtx){document.getElementById('songStatus').textContent='Audio is not supported in this browser.';return;}
+  audioContext=new AudioCtx(); await audioContext.resume(); songPlaying=true;
+  songBtn.textContent='Ⅱ Pause birthday song';
+  document.getElementById('songStatus').textContent='A little melody, especially for Tabi ♡';
+  let start=audioContext.currentTime+0.08, offset=0;
+  melody.forEach(([freq,duration])=>{
+    const osc=audioContext.createOscillator(), gain=audioContext.createGain();
+    osc.type='sine'; osc.frequency.value=freq; gain.gain.setValueAtTime(0.0001,start+offset);
+    gain.gain.exponentialRampToValueAtTime(0.13,start+offset+0.025);
+    gain.gain.exponentialRampToValueAtTime(0.0001,start+offset+duration*0.88);
+    osc.connect(gain); gain.connect(audioContext.destination);
+    osc.start(start+offset); osc.stop(start+offset+duration);
+    offset+=duration+0.06;
+  });
+  songTimers.push(setTimeout(()=>{stopSong();},(offset+0.2)*1000));
+});
+
+const btn=document.getElementById('surpriseBtn'), surprise=document.getElementById('surprise');
+btn.addEventListener('click',()=>{surprise.classList.add('show');btn.textContent='A little more birthday magic ✨';for(let i=0;i<45;i++){const s=document.createElement('span');s.className='sparkle';s.textContent=['✦','♡','✧','♥'][Math.floor(Math.random()*4)];s.style.left=Math.random()*100+'vw';s.style.animationDuration=(2+Math.random()*3)+'s';s.style.fontSize=(12+Math.random()*18)+'px';s.style.color=['#f4d28a','#ffb7d5','#fff6f0'][Math.floor(Math.random()*3)];document.body.appendChild(s);setTimeout(()=>s.remove(),5200)}});
+</script>
+</body>
+</html>
